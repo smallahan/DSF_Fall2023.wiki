@@ -8,6 +8,7 @@
 
 <!-- This is commented out. To only see this in edit mode, not in preview or once you committee the changes -->
 
+### Section 1
 ***
 Here are the Learning Logs from the DSF Fall 2023 program. 
 
@@ -20,6 +21,10 @@ This is a **weekly Log**,  so there is an entry _every week_.
 1. Item two 
 
 ***
+### Section 2
+
+My picture
+
 ![mountain](https://github.com/smallahan/DSF_Fall2023/blob/main/images/Monumento_Natural_O_Frade_e_A_Freira_-_Luciano_Daniel_(03)_(cropped).jpg?raw=true)
 
 ***
