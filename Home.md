@@ -19,6 +19,8 @@ This is a **weekly Log**,  so there is an entry _every week_.
 1. Item one 
 1. Item two 
 
+***
+![mountain](https://github.com/smallahan/DSF_Fall2023/blob/main/images/Monumento_Natural_O_Frade_e_A_Freira_-_Luciano_Daniel_(03)_(cropped).jpg?raw=true)
 
 ***
 Updated 9/12/23
