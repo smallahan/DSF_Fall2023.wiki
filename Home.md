@@ -1,5 +1,7 @@
 ## Welcome to the DSF_Fall2023 wiki!
 
+![Running water](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg/640px-Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg)
+
 ***
 Here are the Learning Logs from the DSF Fall 2023 program. 
 
