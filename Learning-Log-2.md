@@ -23,6 +23,7 @@ Working with data that includes PHI, which is often the type of data that I work
 
 ### Additional thought
 [DMP Tool: Build your Data Management Plan](https://dmptool.org/general_guidance#types-of-data) 
+[UA Libraries Data Management](https://data.library.arizona.edu/data-management)
 
 ****
 
