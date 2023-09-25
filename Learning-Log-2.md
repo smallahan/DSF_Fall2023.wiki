@@ -21,7 +21,10 @@ Using a data management plan, always! I am thinking about the best way to do thi
 ### Thorn:
 Working with data that includes PHI, which is often the type of data that I work with. Although data is typically deidentified, we still have IRB requirements in how this is stored (my research team uses REDCap). I have used Box in the past to keep deidentified files and versions of what I am working on, but thinking about what might be a better approach. 
 
-### Additional thought
+### Additional thoughts
+
+Resources to revisit: 
+
 [DMP Tool: Build your Data Management Plan](https://dmptool.org/general_guidance#types-of-data) 
 
 [UA Libraries Data Management](https://data.library.arizona.edu/data-management)
