@@ -29,6 +29,8 @@ Resources to revisit:
 
 [UA Libraries Data Management](https://data.library.arizona.edu/data-management)
 
+[NIH Data Management Polices](https://sharing.nih.gov/data-management-and-sharing-policy/planning-and-budgeting-for-data-management-and-sharing/writing-a-data-management-and-sharing-plan#after) 
+
 ****
 
 DSF Fall 2023
