@@ -33,6 +33,9 @@ We talked about internal project/team communication, and different tools that ar
 Write anything that you think would be important for YOU later on.
 
 There as been a recent shift away from the use of Twitter for the science community, which at one time was a great platform of open communication, ideas, collaborators, etc. Since the change to X, many have shifted over to other platforms such as Bluesky, which feels as though it is slowly picking up where Twitter used to be. However, Bluesky in particular requires an invite code to join- what barriers does this create? Is this really open science if those that are there reading/posting are doing so by invitation only? What sort of bias does this contribute to?
+
+[GitHub landing pages examples] (https://github.com/nordicgiant2/awesome-landing-page)
+
 ****
 
 DSF Fall 2023
