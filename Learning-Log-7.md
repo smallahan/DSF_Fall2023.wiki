@@ -17,17 +17,17 @@ Here is how the **rose/bud/thorn** learning model works:
 ### Rose:
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
-
+This week we learned about containers and reproducible research. I am completely new to containers, so it was a great learning experience to be able to follow along with how to use containers, and useful commands. 
 
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
 
-
+While I learned a ton in the demonstration, I would like to dig deeper in how this can be implemented in my work, particularly in regards to environment consistency, version control, and platform independence (as these are all issues I have encountered in the past). 
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
 
-
+A challenge for me would be using a container on my own! While I was following during the lesson, I need some practice before being able to make a plan for implementing this into my work. 
 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
